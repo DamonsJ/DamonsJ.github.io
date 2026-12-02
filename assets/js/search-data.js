@@ -394,6 +394,13 @@ ninja.data = [{
           description: " 小说 文学 卡尔维诺 文学史",
           section: "Reading",handler: () => {
               window.location.href = "/reading/the-nonexistent-knight.html";
+            },},{id: "reading-鞑靼人沙漠",
+          title: '《鞑靼人沙漠》',
+          taxonomySource: "_reading/the-tartar-steppe.md",
+          keywords: "小说 文学 文学史",
+          description: " 小说 文学 文学史",
+          section: "Reading",handler: () => {
+              window.location.href = "/reading/the-tartar-steppe.html";
             },},{
         id: 'social-email',
         title: 'email',
